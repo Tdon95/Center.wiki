@@ -18,7 +18,7 @@
 ## 4. Notifications
 * When a user is following another user they will get notified when the latter makes a new post
 * When a user is following a news topic and something important happened in said news topic the user will be notified
-* A user who makes a post and sees activity os that post will be notified of said activity
+* A user who makes a post and sees activity of that post will be notified of said activity
 --------
 ## 5. Posting Articles
 * Users have the ability to post an article and have it be published on the site for others to view
