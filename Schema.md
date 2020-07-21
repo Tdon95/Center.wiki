@@ -18,8 +18,9 @@ Index on sesion_token unique: true
 
 
 ### Articles
+| Column Name        | Data Type          | Details  |
 | ------------- |:-------------:| -----:|
-| id | integer | not null, primary key|
+| id     | integer | not null, primary key |
 | article_url | string | not null|
 | description | text |
 | article_id | integer | not null, indexed, foreign key|
@@ -32,8 +33,9 @@ article_id references articles
 Index on [:author_id, :article_id]
 
 ### Claps/applause (likes)
+| Column Name        | Data Type          | Details  |
 | ------------- |:-------------:| -----:|
-| id | integer | not null, primary key|
+| id     | integer | not null, primary key |
 | user_id | integer | not null, indexed, foreign key|
 | article_id | integer | not null, indexed, foreign key|
 | counter | integer | not null|
@@ -45,8 +47,9 @@ article_id references articles
 Index on [:user_id, :article_id], unique: true
 
 ### Responses (comments)
+| Column Name        | Data Type          | Details  |
 | ------------- |:-------------:| -----:|
-| id | integer | not null, primary key|
+| id     | integer | not null, primary key |
 | body | text | not null|
 | user_id | integer | not null, indexed, foreign key|
 | article_id | integer | not null, indexed, foreign key|
