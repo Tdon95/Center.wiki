@@ -1,4 +1,4 @@
-'''
+```
 {
   entities: {
     users: {
@@ -17,4 +17,4 @@
         followedUsers: [9]
       }
 }
-'''
+```
