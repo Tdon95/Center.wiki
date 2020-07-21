@@ -12,9 +12,9 @@
 | created_at | datetime | not null|
 | updated_at | datetime | not null|
 
-Index on username, unique: true
-Index on email, unique: true
-Index on sesion_token unique: true
+* Index on username, unique: true
+* Index on email, unique: true
+* Index on sesion_token unique: true
 
 
 ### Articles
@@ -28,9 +28,9 @@ Index on sesion_token unique: true
 | created_at | datetime | not null|
 | updated_at | datetime | not null|
 
-author_id references users
-article_id references articles
-Index on [:author_id, :article_id]
+* author_id references users
+* article_id references articles
+* Index on [:author_id, :article_id]
 
 ### Claps/applause (likes)
 | Column Name        | Data Type          | Details  |
@@ -42,9 +42,9 @@ Index on [:author_id, :article_id]
 | created_at | datetime | not null|
 | updated_at | datetime | not null|
 
-user_id references users
-article_id references articles
-Index on [:user_id, :article_id], unique: true
+* user_id references users
+* article_id references articles
+* Index on [:user_id, :article_id], unique: true
 
 ### Responses (comments)
 | Column Name        | Data Type          | Details  |
@@ -56,9 +56,9 @@ Index on [:user_id, :article_id], unique: true
 | created_at | datetime| not null|
 | updated_at | datetime| not null|
 
-user_id references users
-article_id references articles
-Index on [:user_id, :article_id], unique: true
+* user_id references users
+* article_id references articles
+* Index on [:user_id, :article_id], unique: true
 
 
 
