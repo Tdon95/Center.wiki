@@ -4,4 +4,7 @@
 --------
 ## 1. Hosting on Heroku
 --------
-## Making an account (login, logout)
+## 2. Making an account (login, logout)
+* [The user can login and logout of their account]
+* [A user does not necessarily need an account to test the site but can use a demo account to check out some of the features]
+* [Users not logged in can view content on the site but will be unable to share, follow, or comment on any article]
