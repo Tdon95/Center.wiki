@@ -16,5 +16,23 @@
         likedArticles: [55, 99, 712],
         followedUsers: [9]
       }
+    articles: {
+      12: {
+        id: 12,
+        article_url: "https://www.center.com/article/12",
+        description: "My first blog post to Center.com",
+        uploader_id: 7,
+        comments: [2, 7, 17],
+        viewCount: 45,      
+      },
+      76: {
+        id: 76,
+        article_url: "https://www.center.com/article/76",
+        description: "A new Study about dogs",
+        uploader_id: 5,
+        comments: [9, 15, 28, 78, 110],
+        viewCount: 115,      
+      },
+    },
 }
 ```
