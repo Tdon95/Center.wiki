@@ -34,5 +34,20 @@
         viewCount: 115,      
       },
     },
+    responses: {
+      17: {
+        id: 17,
+        body: "wow so cool",
+        author_id: 3,
+        video_id: 3,  
+      },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect account or password"],
+    loggedOut: ["Please log into Center"]
+  },
+  session: { currentUserId: 6 }
 }
 ```
