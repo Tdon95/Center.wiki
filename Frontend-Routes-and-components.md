@@ -23,7 +23,7 @@ The following routes, which were defined in App, will be rendered in the Main Co
   * UserProfileComponent
   * ArticleIndex
     * ArticleIndexItem
-* /ArticlesUpload
+* /upload
   * ArticleUploadForm
 * /articles/:article_id
   * ArticleShow
