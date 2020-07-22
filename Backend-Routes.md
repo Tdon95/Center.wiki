@@ -1,3 +1,3 @@
 # Backend Routes
 --------
-*GET / StaticPagesController#root
+* GET / StaticPagesController#root
