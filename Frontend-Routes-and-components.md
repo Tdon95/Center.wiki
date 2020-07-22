@@ -21,8 +21,6 @@ The following routes, which were defined in App, will be rendered in the Main Co
   * SessionForm
 * /users/:username
   * UserProfileComponent
-  * ArticleIndex
-    * ArticleIndexItem
 * /upload
   * ArticleUploadForm
 * /articles/:article_id
