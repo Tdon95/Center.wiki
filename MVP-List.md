@@ -14,7 +14,7 @@
 * Users can follow other users and be notified when said user writes a new article, or see activity of that user (maybe as a notification).
 
 --------
-## 4. Profile (8/3/2020 1 days)
+## 4. Profile (8/3/2020 1 day)
 * Users will have a place where all other they can view other's articles and follows, etc.
 * Users have a public profile that allows other users to see their articles, follows, etc.
 --------
@@ -24,11 +24,11 @@
 * There will be a nav bar for different popular news topics that a user can view and post to (unsure currently how posts are put on the feed. Are they voted up by users or does every article that gets written get put up regardless of view count etc).
 * Popular articles and blogs would most likely get pinned for other users to view at a later time, for a short period.
 --------
-## 6. Feed (8/6/2020 2 days)
+## 6. Feed (8/6/2020 1.5 days)
 * Users can filter their page by different topics they are interested and have an amalgamation of different articles being presented to them based off their interested topics they choose from.
 * A user can also follow a specific author and have their articles and posts show in their feed.
 --------
-## 7. Production README
+## 7. Production README (8/7/2020 0.5 days)
 --------
 ## Bonus features
 ## 8. Notifications
