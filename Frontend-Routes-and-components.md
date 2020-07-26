@@ -25,3 +25,5 @@ The following routes, which were defined in App, will be rendered in the Main Co
   * ArticleUploadForm
 * /articles/:articleid
   * ArticleShow
+  * ArticleShowForm
+  * ArticleShowItem
