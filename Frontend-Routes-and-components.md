@@ -13,15 +13,13 @@ The following routes, which were defined in App, will be rendered in the Main Co
 * /login 
   * SessionForm
 * /feed
-  * ArticleIndex
-    * ArticleIndexItem
+  * StoriesIndex
+    * StoriesIndexItem
 * /signUp
   * SessionForm
-* /signOut
-  * SessionForm
-* /users/:username
+* /users/:userid
   * UserProfileComponent
 * /upload
   * ArticleUploadForm
-* /articles/:article_id
+* /articles/:articleid
   * ArticleShow
