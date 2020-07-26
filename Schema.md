@@ -26,7 +26,6 @@
 | created_at | datetime | not null|
 | updated_at | datetime | not null|
 
-* author_id references users
 * Index on [:author_id, :article_id]
 
 ### Claps(likes)
