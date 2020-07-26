@@ -31,13 +31,12 @@
 * article_id references articles
 * Index on [:author_id, :article_id]
 
-### Claps/applause (likes)
+### Claps(likes)
 | Column Name        | Data Type          | Details  |
 | ------------- |:-------------:| -----:|
 | id     | integer | not null, primary key |
 | user_id | integer | not null, indexed, foreign key|
 | article_id | integer | not null, indexed, foreign key|
-| counter | integer | not null|
 | created_at | datetime | not null|
 | updated_at | datetime | not null|
 
