@@ -16,19 +16,17 @@
 * Index on sesion_token unique: true
 
 
-### Articles
+### Stories
 | Column Name        | Data Type          | Details  |
 | ------------- |:-------------:| -----:|
 | id     | integer | not null, primary key |
-| article_url | string | not null|
-| description | text |
-| article_id | integer | not null, indexed, foreign key|
+| body | text |
+| viewCount | integer | not null |
 | author_id | integer | not null, indexed, foreign key|
 | created_at | datetime | not null|
 | updated_at | datetime | not null|
 
 * author_id references users
-* article_id references articles
 * Index on [:author_id, :article_id]
 
 ### Claps(likes)
